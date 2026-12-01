@@ -5,11 +5,17 @@ The program writes one deadpan sentence to /output/entry.txt: a year-3026
 curatorial label explaining an ordinary 2026 household object -- a microwave
 oven -- to people who have never seen one. The text is a fixed string, so
 every run produces byte-identical output.
+
+A thousand years on, the placard reads like a field note from an alien
+civilisation: it names the beeps, the impatient eleven seconds, and the
+invisible water-shaking trick, because those small human habits are what
+a future visitor would actually need explained.
 """
 
 import os
 import stat
 
+# The gate counts characters, so the sentence must stay inside 1-280.
 ENTRY = (
     "This microwave oven heated food by agitating the water inside it, "
     "announced completion with three identical beeps, and was opened, "
